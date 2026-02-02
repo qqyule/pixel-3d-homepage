@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "en": {
+      "title": "TEXTGUARD",
+      "subtitle": "The Frontier of Knowledge",
+      "hint": "CLICK ANYWHERE TO EXPLORE",
+      "loading": "LOADING ",
+      "teleport": "Teleporting to location"
+    },
+    "zh": {
+      "title": "TextGuard",
+      "subtitle": "知识的边疆",
+      "hint": "点击地面进行探索",
+      "loading": "正在进入 ",
+      "teleport": "正在传送至目标地点"
+    }
+  },
+  "loadingTexts": {
+    "voxels": "GENERATING VOXELS...",
+    "structures": "BUILDING STRUCTURES...",
+    "character": "SUMMONING DOG...",
+    "ready": "READY."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "pixel-3d-homepage",
+  "version": "1.0.0",
+  "description": "A pixel-style 3D interactive homepage built with Three.js - featuring a cute dog character exploring a voxel world with various buildings",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "threejs",
+    "3d",
+    "pixel-art",
+    "voxel",
+    "interactive",
+    "homepage",
+    "webgl",
+    "creative-coding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pixel-3d-homepage"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

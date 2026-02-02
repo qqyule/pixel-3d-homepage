@@ -1,0 +1,28 @@
+{
+  "worldSize": 220,
+  "dogSpeed": 0.2,
+  "bloomThreshold": 0.85,
+  "bloomStrength": 0.25,
+  "bloomRadius": 0.1,
+  "cameraOffset": {
+    "x": 0,
+    "y": 65,
+    "z": 85
+  },
+  "interactionDistance": {
+    "hover": 15,
+    "enter": 8
+  },
+  "followFactor": 0.6,
+  "particles": {
+    "count": 300,
+    "spread": 200,
+    "maxHeight": 40,
+    "minSpeed": 0.005,
+    "maxSpeed": 0.025,
+    "size": 0.3,
+    "color": "0xffd700",
+    "opacity": 0.8,
+    "rotationSpeed": 0.0005
+  }
+}

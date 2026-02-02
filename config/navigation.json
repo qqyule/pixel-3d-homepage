@@ -1,0 +1,70 @@
+{
+  "buildings": [
+    {
+      "id": "about",
+      "nameEn": "ABOUT",
+      "nameZh": "关于",
+      "x": -45,
+      "z": -25,
+      "color": "0xffffff",
+      "type": "church",
+      "floors": 1,
+      "url": "/about.html"
+    },
+    {
+      "id": "blog",
+      "nameEn": "BLOG",
+      "nameZh": "博客",
+      "x": 45,
+      "z": -25,
+      "color": "0x1e8449",
+      "type": "windmill",
+      "floors": 1,
+      "url": "/blog.html"
+    },
+    {
+      "id": "projects",
+      "nameEn": "PROJECTS",
+      "nameZh": "项目",
+      "x": -35,
+      "z": 35,
+      "color": "0x2874a6",
+      "type": "sheriff",
+      "floors": 1,
+      "url": "/projects.html"
+    },
+    {
+      "id": "gallery",
+      "nameEn": "GALLERY",
+      "nameZh": "画廊",
+      "x": 35,
+      "z": 35,
+      "color": "0xd35400",
+      "type": "saloon",
+      "floors": 2,
+      "url": "/gallery.html"
+    },
+    {
+      "id": "contact",
+      "nameEn": "CONTACT",
+      "nameZh": "联系",
+      "x": -65,
+      "z": 5,
+      "color": "0x717d7e",
+      "type": "watertower",
+      "floors": 1,
+      "url": "/contact.html"
+    },
+    {
+      "id": "labs",
+      "nameEn": "LABS",
+      "nameZh": "实验室",
+      "x": 65,
+      "z": 5,
+      "color": "0x117864",
+      "type": "forge",
+      "floors": 1,
+      "url": "/labs.html"
+    }
+  ]
+}

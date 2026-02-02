@@ -1,0 +1,22 @@
+{
+  "sunset": {
+    "skyTop": "0x120a1f",
+    "skyBottom": "0x943b48",
+    "ground": "0xe0cda9",
+    "sun": "0xffaa00",
+    "light": "0xffaa33",
+    "ambient": "0x6a5acd",
+    "shadow": "0x1a0f0a",
+    "fogDensity": 0.005
+  },
+  "day": {
+    "skyTop": "0x4fa1e0",
+    "skyBottom": "0xffffff",
+    "ground": "0xf0e6d2",
+    "sun": "0xfffee0",
+    "light": "0xffffff",
+    "ambient": "0x999999",
+    "shadow": "0x333333",
+    "fogDensity": 0.002
+  }
+}

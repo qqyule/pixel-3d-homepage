@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textguard - High Fidelity World</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    
+    <!-- 引入样式文件 -->
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/ui.css">
+    <link rel="stylesheet" href="./css/loading.css">
+    <link rel="stylesheet" href="./css/transitions.css">
+    
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- 加载屏 -->
+    <div id="loading-screen">
+        <div class="loading-title">My website</div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="loading-text" id="loading-status">INITIALIZING WORLD...</div>
+    </div>
+
+    <!-- 过渡屏 -->
+    <div id="transition-overlay">
+        <div class="loader-text" id="loading-text">INITIALIZING...</div>
+        <div style="font-size: 1.5rem; color: #555;">Teleporting to location</div>
+    </div>
+
+    <!-- 主标题 -->
+    <div id="main-title">My website</div>
+    <div id="subtitle">The Frontier of Knowledge</div>
+    
+    <!-- UI 层 -->
+    <div id="ui-layer"></div>
+
+    <!-- 控制提示 -->
+    <div class="controls-hint" id="hint">CLICK ANYWHERE TO EXPLORE</div>
+
+    <!-- Canvas 容器 -->
+    <div id="canvas-container"></div>
+
+    <!-- 主入口脚本 -->
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>

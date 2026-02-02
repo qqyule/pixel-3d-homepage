@@ -1,0 +1,34 @@
+/* CSS变量定义 */
+:root {
+    --color-bg-primary: #1a0f2e;
+    --color-text-primary: #fff;
+    --color-text-secondary: #f1c40f;
+    --color-accent: #d35400;
+    --font-primary: 'VT323', monospace;
+    --z-canvas: 1;
+    --z-ui: 10;
+    --z-hint: 20;
+    --z-transition: 200;
+    --z-loading: 500;
+}
+
+/* 基础样式 */
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--color-bg-primary);
+    font-family: var(--font-primary);
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    position: absolute;
+    z-index: var(--z-canvas);
+    transition: opacity 1.5s ease-in;
+    will-change: opacity;
+}

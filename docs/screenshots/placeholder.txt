@@ -1,0 +1,13 @@
+📸 Screenshot Placeholders
+
+Replace these with actual screenshots by:
+1. Running: python3 -m http.server 8000
+2. Opening: http://localhost:8000
+3. Waiting for the loading screen to disappear
+4. Taking screenshots of the rendered 3D scene
+
+Recommended screenshots:
+- main-view.png: Initial view (sunset theme)
+- theme-day.png: Day theme (click ☀ button)
+- buildings.png: Building close-ups
+- ui-overview.png: Full UI view

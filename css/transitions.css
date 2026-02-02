@@ -1,0 +1,38 @@
+/* 过渡动画 */
+#transition-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%  ;
+    background: var(--color-text-primary, #fff);
+    color: #2b1d38;
+    opacity: 0;
+    pointer-events: none;
+    z-index: var(--z-transition, 200);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.8s;
+    will-change: opacity;
+}
+
+#transition-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.loader-text {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+    animation: pulse 1.5s infinite;
+    will-change: opacity, transform;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; transform: scale(0.98); }
+    50% { opacity: 1; transform: scale(1.02); }
+    100% { opacity: 0.6; transform: scale(0.98); }
+}
