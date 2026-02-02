@@ -28,39 +28,64 @@
 
 ## 🎬 Demo & Screenshots
 
+> **📸 Screenshots Coming Soon!** 
+> 
+> To add actual project screenshots, follow the guide in [docs/screenshots/HOWTO.md](./docs/screenshots/HOWTO.md)
+
 ### Main View (Sunset Theme)
 
-![Main View](./docs/screenshots/main-view.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/1a0f2e/d35400?text=Pixel+3D+Homepage+-+Sunset+Theme" alt="Main View - Sunset Theme" width="800"/>
+</div>
 
 *The default sunset theme with warm orange and purple colors. Click anywhere on the ground to move the adorable orange dog character.*
 
 ### Day Theme
 
-![Day Theme](./docs/screenshots/theme-day.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/4fa1e0/ffffff?text=Pixel+3D+Homepage+-+Day+Theme" alt="Day Theme" width="800"/>
+</div>
 
 *Bright daytime theme with blue sky. Switch between themes by stepping on the ☀ button.*
 
 ### Interactive Buildings
 
-![Buildings](./docs/screenshots/buildings.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/2c3e50/ecf0f1?text=Interactive+Buildings" alt="Interactive Buildings" width="800"/>
+</div>
 
 *Explore diverse building types: Church, Windmill, Water Tower, Forge, Saloon, and Sheriff's Office. Each building triggers smooth transitions.*
 
 ### UI Overview
 
-![UI Overview](./docs/screenshots/ui-overview.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/120a1f/f1c40f?text=UI+Overview" alt="UI Overview" width="800"/>
+</div>
 
 *Clean pixel-art UI with bilingual support. Switch between English and Chinese by stepping on the 文 button.*
 
 ---
 
-> **📸 Note:** Screenshots show placeholder images. To add actual screenshots:
-> 1. Run `python3 -m http.server 8000`
-> 2. Open `http://localhost:8000` in your browser
-> 3. Wait for loading to complete
-> 4. Take screenshots and save to `docs/screenshots/`
-> 
-> See [docs/screenshots/README.md](./docs/screenshots/README.md) for details.
+### 📸 How to Add Real Screenshots
+
+Replace the placeholder images above with actual screenshots:
+
+1. **Run the project locally:**
+   ```bash
+   python3 -m http.server 8000
+   # Open http://localhost:8000
+   ```
+
+2. **Take screenshots** following [this guide](./docs/screenshots/HOWTO.md)
+
+3. **Upload to GitHub:**
+   ```bash
+   git add docs/screenshots/*.png
+   git commit -m "docs: add project screenshots"
+   git push
+   ```
+
+4. **Update README** image paths to point to your uploaded screenshots
 
 ## 🚀 Quick Start
 

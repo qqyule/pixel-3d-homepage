@@ -28,39 +28,64 @@
 
 ## 🎬 演示 & 截图
 
+> **📸 截图即将推出！** 
+> 
+> 要添加实际的项目截图，请参考指南 [docs/screenshots/HOWTO.md](./docs/screenshots/HOWTO.md)
+
 ### 主视图（日落主题）
 
-![主视图](./docs/screenshots/main-view.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/1a0f2e/d35400?text=像素3D主页+-+日落主题" alt="主视图 - 日落主题" width="800"/>
+</div>
 
 *默认的日落主题，温暖的橙色和紫色。点击地面任意位置移动可爱的橙色小狗角色。*
 
 ### 白天主题
 
-![白天主题](./docs/screenshots/theme-day.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/4fa1e0/ffffff?text=像素3D主页+-+白天主题" alt="白天主题" width="800"/>
+</div>
 
 *明亮的日间主题，蓝色天空。踩在 ☀ 按钮上可在主题之间切换。*
 
 ### 互动建筑
 
-![建筑](./docs/screenshots/buildings.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/2c3e50/ecf0f1?text=互动建筑" alt="互动建筑" width="800"/>
+</div>
 
 *探索多样的建筑类型：教堂、风车、水塔、铁匠铺、酒馆和警长办公室。每个建筑都会触发流畅的过渡动画。*
 
 ### UI 概览
 
-![UI 概览](./docs/screenshots/ui-overview.png)
+<div align="center">
+  <img src="https://via.placeholder.com/1200x675/120a1f/f1c40f?text=UI+概览" alt="UI 概览" width="800"/>
+</div>
 
 *简洁的像素艺术 UI，支持双语。踩在 文 按钮上可在中英文之间切换。*
 
 ---
 
-> **📸 注意：** 截图显示的是占位图像。要添加实际截图：
-> 1. 运行 `python3 -m http.server 8000`
-> 2. 在浏览器中打开 `http://localhost:8000`
-> 3. 等待加载完成
-> 4. 截取屏幕并保存到 `docs/screenshots/`
-> 
-> 详见 [docs/screenshots/README.md](./docs/screenshots/README.md)。
+### 📸 如何添加真实截图
+
+用实际截图替换上方的占位图片：
+
+1. **本地运行项目：**
+   ```bash
+   python3 -m http.server 8000
+   # 打开 http://localhost:8000
+   ```
+
+2. **截取屏幕截图**，参考[此指南](./docs/screenshots/HOWTO.md)
+
+3. **上传到 GitHub：**
+   ```bash
+   git add docs/screenshots/*.png
+   git commit -m "docs: add project screenshots"
+   git push
+   ```
+
+4. **更新 README** 中的图片路径指向您上传的截图
 
 ## 🚀 快速开始
 
